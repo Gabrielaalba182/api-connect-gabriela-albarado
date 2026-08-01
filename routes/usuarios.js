@@ -1,0 +1,1 @@
+const r=require('express').Router();const c=require('../controllers/usuariosController');r.get('/usuarios',c.listarUsuarios);r.get('/usuarios/:id',c.buscarUsuarioPorId);r.post('/usuarios',c.cadastrarUsuario);r.put('/usuarios/:id',c.atualizarUsuario);r.delete('/usuarios/:id',c.removerUsuario);module.exports=r;
