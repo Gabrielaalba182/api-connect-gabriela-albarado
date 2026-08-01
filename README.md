@@ -1,1 +1,3 @@
-# api-connect-gabriela-albarado
+# API Connect
+
+API REST em Node.js + Express.
