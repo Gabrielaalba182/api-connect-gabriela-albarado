@@ -73,6 +73,4 @@ http://localhost:3000
 
 ## Autor
 
-Gabriela Albarado de Almeida# API Connect
-
-API REST em Node.js + Express.
+Gabriela Albarado de Almeida
